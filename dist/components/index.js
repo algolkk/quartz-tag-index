@@ -135,7 +135,7 @@ function tagPageFor(tag, slugs) {
 }
 
 // src/components/styles/tag-index.scss
-var tag_index_default = ".tag-index {\n  flex-shrink: 0;\n}\n.tag-index .tag-index-title {\n  margin: 0.5rem 0;\n}\n.tag-index .tag-index-list {\n  list-style: none;\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0.4rem 0.6rem;\n  padding-left: 0;\n  margin: 0;\n}\n.tag-index .tag-index-list li {\n  display: inline-flex;\n  align-items: baseline;\n  white-space: nowrap;\n  margin: 0;\n}\n.tag-index .tag-index-tag {\n  border-radius: 8px;\n  background-color: var(--highlight);\n  padding: 0.2rem 0.4rem;\n}\n.tag-index .tag-index-tag.is-current {\n  box-shadow: inset 0 0 0 1px var(--secondary);\n}\n.tag-index .tag-index-count {\n  margin-left: 0.25em;\n  font-size: 0.85em;\n  color: var(--darkgray);\n}";
+var tag_index_default = ".tag-index {\n  flex-shrink: 0;\n}\n.tag-index .tag-index-title {\n  margin: 0.5rem 0;\n}\n.tag-index .tag-index-list {\n  list-style: none;\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0.4rem 0.6rem;\n  padding-left: 0;\n  margin: 0;\n}\n.tag-index .tag-index-list li {\n  display: inline-flex;\n  align-items: baseline;\n  white-space: nowrap;\n  margin: 0;\n}\n.tag-index .tag-index-tag {\n  border-radius: 8px;\n  background-color: var(--highlight);\n  padding: 0.2rem 0.4rem;\n}\n.tag-index .tag-index-tag.is-current {\n  box-shadow: inset 0 0 0 1px var(--secondary);\n}\n.tag-index .tag-index-count {\n  margin-left: 0.25em;\n  font-size: 0.85em;\n  color: var(--darkgray);\n}\n\n@media all and (max-width: 1200px) {\n  .page > #quartz-body .sidebar.right > :is(.mobile-only, .desktop-only) > .tag-index {\n    flex: 1;\n    max-height: 24rem;\n  }\n}";
 var defaultOptions = {
   sort: "count",
   limit: 0,

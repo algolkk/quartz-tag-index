@@ -39,3 +39,15 @@
     color: var(--darkgray);
   }
 }
+
+// Below the desktop breakpoint the right sidebar is a wrapping row, and core gives its direct
+// children `flex: 1` (`.page > #quartz-body .sidebar.right > *`), which lets the chips wrap.
+// A layout `display` (mobile-only / desktop-only) wraps the component in a `display: contents`
+// div, so that rule no longer reaches it and `flex-shrink: 0` above keeps the chips on one line,
+// wider than the screen: give it core's sizing back.
+@media all and (max-width: 1200px) {
+  .page > #quartz-body .sidebar.right > :is(.mobile-only, .desktop-only) > .tag-index {
+    flex: 1;
+    max-height: 24rem;
+  }
+}
